@@ -173,4 +173,4 @@ Thank you for checking out **Awesome-Interactive-Geospatial-Mapping**! 🙏 If y
 
 ## ⚠️ Disclaimer
 
-This list is curated for informational purposes. Pricing, free tier limits, company valuations, and repository star counts are subject to change over time.
+This list is curated for informational purposes. Pricing, free tier limits, company valuations, and repository Stars_Counts are subject to change over time.
